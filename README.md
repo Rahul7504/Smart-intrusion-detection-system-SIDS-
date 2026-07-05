@@ -197,7 +197,7 @@ This project was developed as part of a Bachelor of Technology major project foc
 
 ## 👨‍💻 Author
 
-**Anush Shetty**
+**Rahul Budhani**
 
 Electronics & Computer Science Engineering
 
